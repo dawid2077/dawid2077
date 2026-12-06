@@ -22,11 +22,8 @@ I'm Dawid. I'm an 18-years -old python backend developer who daily drives nixos.
 ![Turso](https://img.shields.io/badge/Turso-4FF8D2?style=for-the-badge&logo=turso&logoColor=black)
 
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=dawid2077&layout=compact&theme=tokyonight&hide=html,css)](https://github.com/anuraghazra/github-readme-stats)
-
-### Working On
+[![Top Langs](https://github-readme-stats-extended.vercel.app/api/top-langs/?username=dawid2077&layout=compact&theme=tokyonight&hide=html,css)](https://github.com/stats-organization/github-stats-extended)
 [![Repo Card](https://github-readme-stats.vercel.app/api/pin/?username=dawid2077&repo=fastapi-template&theme=dark)](https://github.com/dawid2077/fastapi-template)
-
 
 
 ### Contact
