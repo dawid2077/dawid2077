@@ -2,6 +2,12 @@
 I'm Dawid. I'm an 18-years -old python backend developer who daily drives nixos. I really like math,FastAPI and tinkering with LLM's
 
 
+### Currently working on
+**[spootted](https://spootted.dawidm.com)** – Tinder for events: swipe through events in and around Katowice and get your own map of what you like.
+
+<a href="https://spootted.dawidm.com"><img src="spootted.jpg" width="250" alt="spootted: map of events in and around Katowice"></a>
+
+
 ### Tech Stack 🚀
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
