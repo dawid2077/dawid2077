@@ -5,7 +5,7 @@ I'm Dawid. I'm an 18-years -old python backend developer who daily drives nixos.
 ### Currently working on
 **[spootted](https://spootted.dawidm.com)** – Tinder for events: swipe through events in and around Katowice and get your own map of what you like.
 
-<a href="https://spootted.dawidm.com"><img src="spootted.jpg" width="250" alt="spootted: map of events in and around Katowice"></a>
+<a href="https://spootted.dawidm.com"><img src="spootted.jpg" width="300" alt="spootted: match with events in and around Katowice"></a>
 
 [![Repo Card](https://github-readme-stats-extended.vercel.app/api/pin/?username=dawid2077&repo=fastapi-template&theme=dark)](https://github.com/dawid2077/fastapi-template)
 
